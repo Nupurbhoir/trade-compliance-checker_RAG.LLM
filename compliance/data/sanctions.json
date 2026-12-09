@@ -1,0 +1,15 @@
+{
+  "list_version": "DEMO-2026.12 (synthetic teaching data, not a real sanctions list)",
+  "embargoed_countries": {
+    "iran": "Demo embargo programme E-01",
+    "north korea": "Demo embargo programme E-02",
+    "cuba": "Demo embargo programme E-03"
+  },
+  "entities": [
+    {"id": "DEMO-001", "name": "Red Falcon Trading LLC", "aliases": ["Red Falcon General Trading", "RF Trading"]},
+    {"id": "DEMO-002", "name": "Volkov Maritime Holdings", "aliases": ["Volkov Shipping"]},
+    {"id": "DEMO-003", "name": "Zenith Dual Use Components FZE", "aliases": ["Zenith Components"]},
+    {"id": "DEMO-004", "name": "Orion Petrochem Brokers", "aliases": ["Orion Brokers"]},
+    {"id": "DEMO-005", "name": "Black Harbor Logistics", "aliases": ["Blackharbour Logistics"]}
+  ]
+}

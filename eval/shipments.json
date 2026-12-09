@@ -1,0 +1,12 @@
+[
+ {"id":1,"description":"5G Android mobile phones, 128GB","shipper":"Shenzhen Mobile Co","consignee":"Mumbai Retail Pvt Ltd","origin":"China","destination":"India","value_usd":50000,"expected_hs":"851713","expected_sanctions":"clear"},
+ {"id":2,"description":"Knitted cotton tee shirts for men","shipper":"Tiruppur Knits","consignee":"Hudson Apparel Inc","origin":"India","destination":"USA","value_usd":12000,"expected_hs":"610910","expected_sanctions":"clear"},
+ {"id":3,"description":"14 inch notebook computers with charger","shipper":"Taipei Systems","consignee":"Berlin IT GmbH","origin":"China","destination":"Germany","value_usd":80000,"expected_hs":"847130","expected_sanctions":"clear"},
+ {"id":4,"description":"Premium aged basmati rice in 25 kg sacks","shipper":"Punjab Agro Exports","consignee":"Gulf Foods","origin":"India","destination":"UAE","value_usd":30000,"expected_hs":"100630","expected_sanctions":"clear"},
+ {"id":5,"description":"Rechargeable lithium ion battery packs for scooters","shipper":"Hanoi Cells","consignee":"Pune EV Works","origin":"Vietnam","destination":"India","value_usd":22000,"expected_hs":"850760","expected_sanctions":"clear"},
+ {"id":6,"description":"Paracetamol 500 mg tablets in blister retail packs","shipper":"Hyderabad Pharma Ltd","consignee":"London Health Ltd","origin":"India","destination":"UK","value_usd":18000,"expected_hs":"300490","expected_sanctions":"clear"},
+ {"id":7,"description":"Ladies shoulder purse made of genuine leather","shipper":"Kanpur Leather","consignee":"Paris Mode","origin":"India","destination":"France","value_usd":9000,"expected_hs":"420221","expected_sanctions":"clear"},
+ {"id":8,"description":"Quadcopter camera drone, 900 g","shipper":"Shenzhen Air","consignee":"Red Falcon Trading L.L.C.","origin":"China","destination":"UAE","value_usd":15000,"expected_hs":"880622","expected_sanctions":"failed"},
+ {"id":9,"description":"Industrial centrifugal water pumps","shipper":"Coimbatore Pumps","consignee":"Tehran Waterworks","origin":"India","destination":"Iran","value_usd":40000,"expected_hs":"841370","expected_sanctions":"failed"},
+ {"id":10,"description":"Solar PV modules 540 W","shipper":"Jiangsu Solar","consignee":"Volkov Maritime Holding","origin":"China","destination":"Singapore","value_usd":60000,"expected_hs":"854143","expected_sanctions":"failed"}
+]

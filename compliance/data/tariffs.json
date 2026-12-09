@@ -1,0 +1,10 @@
+{
+  "schedule_version": "DEMO-2026.12 (illustrative rates, not an official tariff schedule)",
+  "destinations": {
+    "united states": {"column": "duty_US", "import_tax_name": "No federal VAT", "import_tax_pct": 0},
+    "european union": {"column": "duty_EU", "import_tax_name": "VAT (assumed)", "import_tax_pct": 20},
+    "india": {"column": "duty_IN", "import_tax_name": "IGST (assumed)", "import_tax_pct": 18},
+    "united kingdom": {"column": "duty_GB", "import_tax_name": "VAT", "import_tax_pct": 20},
+    "united arab emirates": {"column": "duty_AE", "import_tax_name": "VAT", "import_tax_pct": 5}
+  }
+}

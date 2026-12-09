@@ -1,0 +1,12 @@
+mcp>=2.3,<3
+pydantic>=2.10,<3
+pydantic-ai-slim[groq]>=2,<3
+langgraph>=1,<2
+langchain>=1,<2
+langchain-community
+langchain-text-splitters
+langchain-groq>=1,<2
+streamlit
+scikit-learn
+python-dotenv
+pytest

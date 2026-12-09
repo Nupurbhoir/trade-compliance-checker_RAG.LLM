@@ -1,0 +1,7 @@
+.env
+reports/
+audit_log.jsonl
+__pycache__/
+.venv/
+.pytest_cache/
+.DS_Store
